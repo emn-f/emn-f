@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://emn-f.github.io/holmes/pt-br/">
+  <a href="https://emn-f.github.io/emanuelakaholmes/pt-br/">
     <img src="./.github/assets/banner.svg" alt="Emanuel Ferreira aka HOLMES_" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://emn-f.github.io/holmes/pt-br/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-HOLMES__%20%E2%86%97-e62429?style=flat-square&labelColor=090d16" alt="Portfólio HOLMES_" /></a>
+  <a href="https://emn-f.github.io/emanuelakaholmes/pt-br/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-HOLMES__%20%E2%86%97-e62429?style=flat-square&labelColor=090d16" alt="Portfólio HOLMES_" /></a>
   <a href="https://www.linkedin.com/in/emanuelferreira"><img src="https://img.shields.io/badge/LINKEDIN-%E2%86%97-0891b2?style=flat-square&labelColor=090d16" alt="LinkedIn" /></a>
   <a href="https://medium.com/@emnferreira"><img src="https://img.shields.io/badge/MEDIUM-%E2%86%97-6ee7b7?style=flat-square&labelColor=090d16" alt="Medium" /></a>
   <a href="http://lattes.cnpq.br/1681360365008995"><img src="https://img.shields.io/badge/LATTES-CNPQ-f1f1f6?style=flat-square&labelColor=090d16" alt="Currículo Lattes" /></a>
