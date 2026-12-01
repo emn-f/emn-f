@@ -16,7 +16,7 @@
 $ whoami --context
 > Emanuel Ferreira (Salvador, BA) · Graduando em Engenharia de Software (UCSal · 2028) · Técnico em TI (IFBA)
 > Na área desde 2022: QA de ERP → Suporte & SQL/ETL → Infraestrutura, IAM (AD) e Automação na Continental
-> Foco atual: posições como Analista ou Assistente Júnior em Desenvolvimento, Dados ou Segurança
+> Foco atual: vaga júnior em Desenvolvimento Backend, IA Aplicada ou DevOps
 ```
 
 ---
@@ -34,7 +34,7 @@ $ whoami --context
     <tr>
       <td valign="top">
         <h3>🌈 Vox AI</h3>
-        <code>RAG · Supabase · Gemini · DevSecOps</code><br /><br />
+        <code>Python · FastAPI · RAG · Supabase · Gemini · DevSecOps</code><br /><br />
         Fundador & Tech Lead<br /><br />
         <a href="https://github.com/emn-f/vox-ai"><b>Repositório</b></a> ·
         <a href="https://emn-f.github.io/vox-ai-docs/"><b>Docs</b></a> ·
@@ -43,6 +43,7 @@ $ whoami --context
       <td valign="top">
         Assistente open source de informação e acolhimento para a população LGBTQIA+ de Salvador.<br /><br />
         • <b>De Planilhas a RAG escalável:</b> migração do MVP local para <code>Supabase + pgvector</code> e inferência via API Gemini, com política de coleta zero de dados pessoais e <b>redução de ~80% no consumo de RAM</b>.<br />
+        • <b>Avaliação RAG:</b> 65 cenários (Golden Datasets v1.0–v1.3) com 94,5% de fidelidade normativa e 85,1% de revocação.<br />
         • <b>Gatekeep (DevSecOps):</b> esteira em Git hooks + GitHub Actions com varredura de segredos, validação de migrations, Semgrep e code review automatizado sobre diff sanitizado.
       </td>
     </tr>
@@ -50,7 +51,7 @@ $ whoami --context
       <td valign="top">
         <h3>🏛️ MentoraOS</h3>
         <code>React 19 · Node.js · Express 5 · PostgreSQL · OCI</code><br /><br />
-        SaaS Multi-Tenant em Produção<br /><br />
+        SaaS Multi-Tenant · Piloto em Validação · Código Privado<br /><br />
         <a href="https://mentoraos.com"><b>mentoraos.com</b></a> ·
         <a href="https://app.mentoraos.com"><b>App ↗</b></a>
       </td>
@@ -63,8 +64,8 @@ $ whoami --context
     <tr>
       <td valign="top">
         <h3>🛡️ Odé CLI & KillerOffice</h3>
-        <code>Python · PowerShell · Active Directory · M365</code><br /><br />
-        Continental · Ferramentas Internas
+        <code>Python · PowerShell · M365</code><br /><br />
+        Continental · Ferramentas Internas · Código Privado
       </td>
       <td valign="top">
         Automação de auditoria de endpoints e diagnóstico de licenciamento corporativo sem interromper o usuário.<br /><br />
