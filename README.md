@@ -83,7 +83,7 @@ $ whoami --context
 | Projeto | O que resolve | Stack |
 | :--- | :--- | :--- |
 | [**Respire**](https://respiretea-mvp.vercel.app/) `beta` | Jogo narrativo de cartas para treinar flexibilidade cognitiva e autorregulação (respiração 4-7-8) em jovens com TEA | `React 19` `TypeScript` `Tailwind` `Vitest` |
-| [**PsiBook**](https://psibook-site.vercel.app) | Prontuário eletrônico para psicólogos com isolamento por RLS e modo de privacidade em 1 clique | `Next.js 15` `TypeScript` `Supabase` |
+| [**PsiBook**](https://usepsibook.vercel.app) | Prontuário eletrônico para psicólogos com isolamento por RLS e modo de privacidade em 1 clique | `Next.js 15` `TypeScript` `Supabase` |
 | [**Sonitus**](https://github.com/emn-f/sonitus) | Mapa comunitário de ruído urbano para acessibilidade sensorial (extensão UCSal) | `TypeScript` |
 | [**EcoCílios**](https://github.com/emn-f/ecocilios) | Prevenção de enchentes urbanas com IoT e biomimética (extensão UCSal) | `IoT` |
 | [**Plumbum**](https://github.com/emn-f/plumbum) | Plataforma de correção de textos desenvolvida no Grupo de Pesquisa Mosaico (bolsa IFBA) | `React` `TypeScript` `PHP` `MySQL` |
